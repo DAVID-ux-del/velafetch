@@ -1,0 +1,14 @@
+{
+  "name": "velafetch",
+  "version": "1.0.0",
+  "description": "A focused local-first desktop video downloader",
+  "main": "main/index.js",
+  "type": "module",
+  "author": "DAVID-ux-del and VelaFetch contributors",
+  "homepage": "https://github.com/DAVID-ux-del/velafetch",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "41.1.0"
+  }
+}

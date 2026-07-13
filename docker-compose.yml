@@ -1,0 +1,13 @@
+services:
+  velafetch:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8899:8899"
+    volumes:
+      - velafetch-data:/app/velafetch
+    restart: unless-stopped
+
+volumes:
+  velafetch-data:
